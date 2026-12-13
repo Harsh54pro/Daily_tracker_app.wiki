@@ -1,5 +1,3 @@
-# Cloud Sync and Devices
-
 Cloud sync keeps your phone, laptop and any other browser in step. It is optional: without it the app works fully on one device, and you can move records with backup files instead (see [Backups and Your Data](Backups-and-Your-Data)).
 
 ## What syncs

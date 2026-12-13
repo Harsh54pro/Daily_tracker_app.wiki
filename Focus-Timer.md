@@ -1,5 +1,3 @@
-# Focus Timer
-
 ## Two modes
 
 - **Open-ended focus**: counts up until you press **Finish**.

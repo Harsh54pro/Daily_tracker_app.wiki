@@ -1,5 +1,3 @@
-# Low Productivity Reasons
-
 ## The rule
 
 A session's **focus productivity** = focus ÷ (focus + distraction). Planned breaks are left out.

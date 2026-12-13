@@ -1,5 +1,3 @@
-# Getting Started
-
 ## 1. Open it
 
 Go to **https://harsh54pro.github.io/Daily_tracker_app/** in Chrome, Edge, Firefox or Safari. No account is needed to start; records are saved in the browser straight away.

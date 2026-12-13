@@ -1,5 +1,3 @@
-# History and Analytics
-
 ## History
 
 Every study session, newest first. Search by text, filter by subject or date, or tick **Below 75% only**. **Export CSV** (top right) downloads every session. Open a session to see its full timeline, add or change a low-productivity reason, or **delete** it (deletions sync to your other devices). **Log study** adds a session by hand.

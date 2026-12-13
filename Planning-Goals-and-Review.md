@@ -1,5 +1,3 @@
-# Planning, Goals and Review
-
 ## Daily plan
 
 On **Today → Today's plan**, press **Plan** (or **Plan tomorrow**) and give each subject the hours you intend to study. **Copy previous day** repeats yesterday's plan.

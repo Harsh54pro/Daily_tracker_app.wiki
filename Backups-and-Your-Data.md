@@ -1,5 +1,3 @@
-# Backups and Your Data
-
 ## Where your data lives
 
 - **On each device:** in the browser's own database for this site (IndexedDB), plus an emergency copy. Nothing uses cookies.

@@ -1,5 +1,3 @@
-# For Developers
-
 Source: https://github.com/Harsh54pro/Daily_tracker_app · Stack: React 19, strict TypeScript, Vite, Vitest, Playwright, Supabase (optional cloud sync), GitHub Pages.
 
 ## Run it locally

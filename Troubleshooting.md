@@ -1,5 +1,3 @@
-# Troubleshooting
-
 ### "Too many emails sent recently. Wait an hour and try again."
 The free email service sends about 2 sign-in emails per hour. Wait an hour. Once signed in, a browser stays signed in, so this only matters when adding a device.
 
